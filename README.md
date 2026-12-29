@@ -13,6 +13,6 @@
 | [Predloshka](https://github.com/deco9er/Predloshka) | Принимает сообщения и медиа через Telegram и помогает администратору отвечать на обращения. |
 | [Sapper Bot](https://github.com/deco9er/Sapper-bot) | Софт для игры «Сапёр». |
 | [My test by deco9er](https://github.com/deco9er/my-test-by-deco9er) | Android-приложение для просмотра и прохождения тестов MyTestX (.mtf) без интернета. |
-| [My test by deco9er]( [https://github.com/deco9er/volna-expressive-multiplatform) | Форк яндекс музыки, написанный на расте. и конечно же MD3 |
+| [Волна]([https://github.com/deco9er/volna-expressive-multiplatform) | Форк яндекс музыки, написанный на расте. и конечно же MD3 |
 
 **Стек** · Python, aiogram, SQLite, SQLAlchemy, Selenium
